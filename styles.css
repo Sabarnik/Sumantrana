@@ -409,15 +409,30 @@ em {
 }
 
 .hero-title {
-    font-size: clamp(3rem, 7vw, 5.5rem);
-    font-weight: 400;
+    font-size: clamp(3.5rem, 8vw, 6rem);
+    font-weight: 500;
     line-height: 1.1;
     color: var(--color-heading);
-    margin-bottom: var(--space-lg);
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.01em;
 }
 
-.hero-title em {
-    font-weight: 400;
+.hero-subhead {
+    font-family: var(--font-sans);
+    font-size: clamp(0.85rem, 1.5vw, 1.15rem);
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: var(--space-sm);
+}
+
+.hero-tagline {
+    font-family: var(--font-serif);
+    font-size: clamp(1.2rem, 2.5vw, 1.75rem);
+    font-style: italic;
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-lg);
 }
 
 .hero-divider {
